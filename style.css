@@ -6,8 +6,9 @@ html,
 body {
     margin: 0;
     width: 100%;
-    height: 100%;
-    overflow: hidden;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
     background: #8b0000;
     color: white;
     font-family: Arial, sans-serif;
@@ -20,6 +21,53 @@ body {
     align-items: center;
     position: relative;
     overflow: hidden;
+    background: url("./417795933_4bc3ab7c-7d38-4fbc-9691-ca53ee63f505.jpg") center center / cover no-repeat;
+}
+
+.site-header {
+    position: absolute;
+    top: 24px;
+    left: clamp(20px, 5vw, 72px);
+    right: clamp(20px, 5vw, 72px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 3;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+}
+
+.brand img {
+    display: block;
+    width: 170px;
+    height: 80px;
+    object-fit: fill;
+}
+
+.site-header ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header nav a {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 6px;
 }
 
 #scene {
@@ -82,6 +130,15 @@ body {
 }
 
 @media (max-width: 700px) {
+    .site-header {
+        top: 16px;
+    }
+
+    .brand img {
+        width: 130px;
+        height: 70px;
+    }
+
     #scene {
         width: 100vw;
         height: 45vh;
@@ -129,4 +186,33 @@ body {
         opacity: 0;
         visibility: hidden;
     }
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal:target {
+    display: flex;
+}
+
+.modal iframe {
+    width: 80%;
+    height: 80%;
+    border: none;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
 }

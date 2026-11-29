@@ -37,7 +37,7 @@ loader.load("/vecna.glb", (gltf) => {
     const box = new THREE.Box3().setFromObject(model);
     const center = box.getCenter(new THREE.Vector3());
     const size = box.getSize(new THREE.Vector3());
-    const scale = 2 / Math.max(size.x, size.y, size.z);
+    const scale = 3 / Math.max(size.x, size.y, size.z);
 
     model.scale.setScalar(scale);
     model.position.set(-center.x * scale, -center.y * scale, -center.z * scale);

@@ -10,17 +10,31 @@
 
 <body>
     <div id="scene"></div>
-    <section class="hero">
+    <section class="hero" id="home">
         <div id="loader">
             <img src="./public/icon.png">
         </div>
-        <div class="info">
+        <header class="site-header">
+            <a class="brand" href="#home">
+                <img src="./public/st-icon.png">
+            </a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#characters">Characters</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div class="info" id="characters">
             <h1 class="header">Stranger Things</h1>
             <p>
                 In the town of Hawkins, Indiana, a young boy named Will Byers goes missing under mysterious circumstances. As his friends and family search for him, they uncover a series of supernatural events and government conspiracies that threaten their town. With the help of a mysterious girl with psychokinetic abilities, they must confront the dark forces that have invaded their world.
             </p>
 
-            <a href="https://www.youtube.com/watch?v=b9EkMc79ZSU" class="ytbutton" target="_blank">Watch Trailer</a>
+            <a href="#trailer" class="ytbutton" target="_blank">Watch Trailer</a>
+            <div id="trailer" class="modal">
+                <a href="#" class="close">&times;</a>
+                <iframe src="https://www.youtube.com/embed/mnd7sFt5c3A" frameborder="0" allowfullscreen></iframe>
+            </div>
         </div>
     </section>
     
