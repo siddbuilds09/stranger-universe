@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    background: #8b0000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;   
+}
+
+#scene {
+    position: absolute;
+    right: 5;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    z-index: 1;
+}
+
+#scene img {
+    display: block;
+}
+
+.info {
+    width: 50%;
+    margin-left: 50%;
+    position: relative;
+    z-index: 2;
+}
+
+.info h1 {
+    font-size: 75px;
+    line-height: 1.2;
+    margin: 0 0 25px;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0 #380000;
+}
+
+.tagline {
+    color: #ffb3b3;
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+
+.info p {
+    max-width: 500px;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+.ytbutton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: #8b0000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.ytbutton:hover {
+    background: #ffb3b3;
+    color: white;
+}
