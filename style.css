@@ -21,7 +21,16 @@ body {
     align-items: center;
     position: relative;
     overflow: hidden;
-    background: url("./417795933_4bc3ab7c-7d38-4fbc-9691-ca53ee63f505.jpg") center center / cover no-repeat;
+    background: url("./public/hero-bg.png") center center / cover no-repeat;
+}
+
+.hero-cover {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
 }
 
 .site-header {
@@ -88,7 +97,7 @@ body {
 
 .info {
     width: 50%;
-    margin-left: 50%;
+    margin-left: 0%;
     position: relative;
     z-index: 2;
 }
@@ -215,4 +224,47 @@ body {
     color: white;
     font-size: 30px;
     text-decoration: none;
+}
+
+.characters {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #050505;
+    padding: 40px 5%;
+    color: white;
+}
+
+.characters::before {
+    content: "✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧    ✦  ⚡  ☆  ⌁  ✧  ☠  ⚡  ☆  ✦  ⌁  ⚡  ✧";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    white-space: pre-wrap;
+    font-size: 55px;
+    line-height: 110px;
+    color: rgba(255, 255, 255, 0.12);
+}
+
+.characters-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.character-card {
+    background: #201515;
+    text-align: center;
+}
+
+.character-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .characters-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
