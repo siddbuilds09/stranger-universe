@@ -1,7 +1,7 @@
 # Stranger Universe
 
 ### Description
-A website with overview of webseries, characters and a quiz to test your knowledge of show.
+A website with overview of Stranger Things webseries, characters and a quiz to test your knowledge of show.
 
 ---
 ### Demo
